@@ -38,7 +38,7 @@ Right now, you've got 2 options:
 - **If you're familiar with how GitHub works**, [open a pull request](https://github.com/GamerJoep/MinetopiaVehicles/pulls) where you'll add the new file.
 
   > All messages are stored in [`src/main/resources/messages/`](https://github.com/GamerJoep/MinetopiaVehicles/tree/master/src/main/resources/messages).<br>
-  > ⚠ New version are often developped in another branch. (But don't worry, we may adjust your PR so it's okay.)
+  > ⚠ New version are often developed in another branch. (But don't worry, we may adjust your PR so it's okay.)
 - **In case you don't understand Git**, contact us at our [Discord](https://discord.gg/vehicle) and send us your file there.
 
   > It may take a little longer if you submit your file via Discord, but it'll get here eventually.
